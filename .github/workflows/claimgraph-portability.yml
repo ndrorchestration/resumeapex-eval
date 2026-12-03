@@ -16,7 +16,7 @@ jobs:
       - name: Checkout exact ClaimGraph candidate
         uses: actions/checkout@v4
         with:
-          repository: ndrorchestration/DGAF-Framework
+          repository: ndrorchestration/Agentic-Governance-Orchestrator
           ref: dd78fd19224251cafc7c8b63a95624d3ab50f580
           path: _deps/dgaf
       - name: Set up Python
