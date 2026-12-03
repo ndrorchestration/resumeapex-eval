@@ -17,7 +17,7 @@ jobs:
       - name: Checkout exact Assurance Profile candidate
         uses: actions/checkout@v4
         with:
-          repository: ndrorchestration/DGAF-Framework
+          repository: ndrorchestration/Agentic-Governance-Orchestrator
           ref: 08bdb60dfb42e19e51d6f3ecb9f559f521e92cba
           path: _deps/dgaf
 
